@@ -1,21 +1,6 @@
-<div align="center">
-
 # DevConnect API
 
-**A REST API for developers, their skills, and the projects they build together.**
-
-![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1.2-6DB33F?logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-4169E1?logo=postgresql&logoColor=white)
-![Maven](https://img.shields.io/badge/Build-Maven%20Wrapper-C71A36?logo=apachemaven&logoColor=white)
-![Tests](https://img.shields.io/badge/Tests-1%20passed-brightgreen)
-![Smoke tests](https://img.shields.io/badge/Smoke%20tests-28%20passed-brightgreen)
-
-[Quick Start](#quick-start) · [API Reference](#api-endpoints) · [Architecture](#architecture) · [Testing](#testing) · [Documentation](#documentation)
-
-</div>
-
----
+A Spring Boot REST API for developers, their skills, and the projects they build together.
 
 ## Overview
 
@@ -23,10 +8,6 @@ DevConnect is a Spring Boot service that manages **developers**, their **skills*
 **projects** they own or join. It exposes a versioned REST API backed by PostgreSQL, with
 request validation, consistent error responses, and DTO-based contracts that never leak
 JPA entities.
-
-The implementation completes the instructor's starter repository in place. The original
-package structure, entities, and relationships are retained; the controller, service,
-repository, and DTO layers were completed rather than replaced.
 
 ### Capabilities
 
