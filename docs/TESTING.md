@@ -9,8 +9,8 @@ Tester: **Kannuru Erimiya**
 |---|---|
 | Spring Boot | 4.1.2 |
 | Java language level | 17 |
-| JDK used to run Maven/tests | OpenJDK 27.0.1.1 (Maven) / Oracle JDK 26.0.1 (shell) |
-| Maven | 3.10.2 (Maven Wrapper) |
+| JDK used to run Maven/tests | Oracle JDK 26.0.1 |
+| Maven | 3.10.0 (Maven Wrapper) |
 | PostgreSQL | 18.7 (Homebrew), running on `localhost:5432` |
 | Database | `devconnectB` (mixed case, quoted at creation) |
 | Application port | 8080 |
