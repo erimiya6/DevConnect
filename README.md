@@ -24,7 +24,7 @@ DevConnect is a Spring Boot service that manages **developers**, their **skills*
 request validation, consistent error responses, and DTO-based contracts that never leak
 JPA entities.
 
-The implementation completes the instructor's Group B starter in place. The original
+The implementation completes the instructor's starter repository in place. The original
 package structure, entities, and relationships are retained; the controller, service,
 repository, and DTO layers were completed rather than replaced.
 
@@ -491,19 +491,3 @@ server-controlled fields, duplicates, and unknown IDs.
 | [docs/API.md](docs/API.md) | Endpoint reference with request/response examples and PATCH semantics |
 | [docs/TESTING.md](docs/TESTING.md) | Test checklist, commands, and recorded results |
 | [docs/REPORT.md](docs/REPORT.md) | LAB 01 submission report (PASS / NOT TESTED) |
-
----
-
-## Project Details
-
-| | |
-|---|---|
-| Assignment | LAB 01 — Complete the DevConnect API (Group B) |
-| Author | **Kannuru Erimiya** ([@erimiya6](https://github.com/erimiya6)) |
-| Starter repository | [ayushsharmasst/DevConnectGroupB](https://github.com/ayushsharmasst/DevConnectGroupB) |
-| Repository | [erimiya6/DevConnect](https://github.com/erimiya6/DevConnect) |
-| Default branch | `main` |
-| IDE | Antigravity (Windows) |
-
-The instructor's starter repository was cloned locally only. No commit was pushed to it,
-and this repository uses its own git history.
