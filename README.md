@@ -2,6 +2,8 @@
 
 A Spring Boot REST API for developers, their skills, and the projects they build together.
 
+**Group:** B
+
 ## Overview
 
 DevConnect is a Spring Boot service that manages **developers**, their **skills**, and the
